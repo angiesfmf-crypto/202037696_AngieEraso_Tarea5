@@ -1,4 +1,4 @@
-# Escenario 2: Dosificación de Presión en Red de Gas Natural
+# Escenario 2: Dosificación de Presión en Red de Gas Natural - Angie Eraso
 
 presion = float(input("Ingrese la presión actual en Bar: "))
 
